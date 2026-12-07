@@ -76,6 +76,14 @@
 >
 > *How-Agentic PDF 国内下载地址 : [https://www.datawhale.cn/learn/summary/xxx](https://www.datawhale.cn/learn/summary/xxx)*
 
+如需在本地导出最新 PDF，在仓库根目录运行（需提前安装 Pandoc 与 Chrome/Chromium）：
+
+```bash
+python tools/build_pdf.py
+```
+
+脚本会按 `site.json` 的顺序合并 `docs/` 中的各章 Markdown，经 Pandoc 转为 HTML 后由无头 Chrome 渲染，输出 `dist/zh.pdf` 与 `dist/en.pdf`。
+
 ## 💡 如何学习
 
 &emsp;&emsp;本项目兼顾原理讲解与工程实践。阅读时不需要深厚的算法训练背景，也不必预先熟悉某个智能体框架，只要具备基础的 Python 语法、了解大模型的基本概念，并习惯借助 AI 工具辅助阅读代码与开发，就可以顺利上手。零基础或对智能体感兴趣的读者可以从上篇第 1 章开始。已经做过智能体应用的开发者，可以结合目录直接查阅具体机制。希望深入系统设计的在校学生、研究生和开发者，则可以在掌握上篇内容后选择下篇的某一条路线继续学习。

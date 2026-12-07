@@ -76,6 +76,14 @@ The manuscript and companion code are organized separately so each chapter can b
 >
 > *How-Agentic PDF Mirror (China): [https://www.datawhale.cn/learn/summary/xxx](https://www.datawhale.cn/learn/summary/xxx)*
 
+To export the latest PDF locally, run the following from the repository root (requires Pandoc and Chrome/Chromium to be installed):
+
+```bash
+python tools/build_pdf.py
+```
+
+The script merges the chapter Markdown under `docs/` in the order defined by `site.json`, converts it to HTML with Pandoc, and renders it with headless Chrome, producing `dist/zh.pdf` and `dist/en.pdf`.
+
 ## 💡 How to Study
 
 This project balances conceptual clarity with engineering practice. Reading this handbook does not require a deep background in model training or prior familiarity with any specific agent framework. Basic Python syntax, a general understanding of large language models, and the habit of using AI tools to read code and debug are all you need to get started. Beginners and readers interested in agents can start directly with Chapter 1. Developers who have already built agent applications can jump straight to specific mechanisms via the table of contents. Students, graduate researchers, and engineers aiming for deeper system design can pick any track in Part II after completing Part I.
